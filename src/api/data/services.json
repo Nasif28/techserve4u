@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "icon": "/services/icon1.png",
+        "title": "E-Commerce Landing Page",
+        "para": "A conversion-focused E-Commerce landing page designed to effectively showcases key products, special offers, and provides a seamless shopping experience to drive sales.",
+        "image": "/services/s1.png"
+    },
+    {
+        "id": 2,
+        "icon": "/services/icon2.png",
+        "title": "Online Product Sale",
+        "para": "Our online product sale platform enables businesses to showcase and sell products effortlessly. With features like intuitive product catalogs, secure checkout, and real-time inventory updates.",
+        "image": "/services/s2.png"
+    },
+    {
+        "id": 3,
+        "icon": "/services/icon3.png",
+        "title": "E-Commerce App Development",
+        "para": "We specialize in E-Commerce app development, crafting custom, high-performance mobile applications that deliver seamless and engaging shopping experiences.",
+        "image": "/services/s3.png"
+    },
+    {
+        "id": 4,
+        "icon": "/services/icon4.png",
+        "title": "E-Commerce Services",
+        "para": "Our E-Commerce services streamline online business operations by providing robust platforms for product listings, secure payment processing, inventory management, and fast shipping",
+        "image": "/services/s4.png"
+    },
+    {
+        "id": 5,
+        "icon": "/services/icon5.png",
+        "title": "QuickCart Solutions",
+        "para": "QuickCart Solutions offers fast, reliable, and user-friendly eCommerce platforms designed to simplify online shopping.",
+        "image": "/services/s5.png"
+    },
+    {
+        "id": 6,
+        "icon": "/services/icon6.png",
+        "title": "E-Commerce Saas Product",
+        "para": "Our E-Commerce SaaS product delivers a scalable, cloud-based platform that simplifies online store management.",
+        "image": "/services/s6.png"
+    }
+]

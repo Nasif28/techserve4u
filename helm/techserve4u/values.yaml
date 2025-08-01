@@ -1,0 +1,22 @@
+# Default values for ts4u-backend.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+replicaCount: 1
+
+namespace: techserve4u
+
+host: techserve4u.com
+wwwHost: www.techserve4u.com
+
+image:
+  name: techserve4u
+  repository: ts4udocker/techserve4u
+  tag: main-latest
+  pullPolicy: Always
+imagePullSecrets:
+  name: regcred
+
+
+
+

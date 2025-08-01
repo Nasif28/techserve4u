@@ -1,0 +1,32 @@
+[
+    {
+        "id": "item-1",
+        "no": "01",
+        "question": "What services does your company offer?",
+        "answer": "We specialize in end-to-end eCommerce solutions, including web and mobile app development, SEO, and CloudOps consultancy, ensuring seamless user experiences and efficient backend management."
+    },
+    {
+        "id": "item-2",
+        "no": "02",
+        "question": "How can I book a meeting with your team?",
+        "answer": "You can easily book a meeting by clicking on the “Book a Meeting” button on our homepage or by visiting the “Contact Us” section where you’ll find a form to schedule a consultation."
+    },
+    {
+        "id": "item-3",
+        "no": "03",
+        "question": "Do you provide ongoing support after project completion?",
+        "answer": "Yes, we offer post-launch support and maintenance to ensure that your platform continues to function optimally, including updates, bug fixes, and feature enhancements."
+    },
+    {
+        "id": "item-4",
+        "no": "04",
+        "question": "What technologies do you use for development?",
+        "answer": "Our tech stack includes modern technologies such as React, Next.js, Node.js, and Tailwind CSS, along with cloud platforms like AWS for CloudOps consultancy."
+    },
+    {
+        "id": "item-5",
+        "no": "05",
+        "question": "How long does it take to complete a project?",
+        "answer": "The timeline for project completion varies based on its complexity and scope. Typically, small to medium-sized projects can be completed within 4-8 weeks, while larger projects may take longer."
+    }
+]
